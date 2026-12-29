@@ -34,7 +34,7 @@ Pick an open question (`node tools/check.mjs` counts them; any id in Omaphysics'
    and the whole model in one or two plain sentences for a teacher.
 4. State each law as an equation a textbook would print. Keep intermediate quantities as
    symbols rather than substituting them away. Put cleverness in proofs, never in models.
-5. Run `node tools/check.mjs --adopt <name>`, then `node --test test/`, and open a pull request
+5. Run `node tools/check.mjs --adopt <name>`, then `node --test "test/*.test.mjs"`, and open a pull request
    with `results.json`.
 
 `sorry`, `native_decide` and extra axioms are refused. If the proof won't go through because

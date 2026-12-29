@@ -17,7 +17,7 @@ jobs:
       - name: Questions
         run: git clone --quiet https://github.com/seawolf-seno/omaphysics.git ../omaphysics
       - name: Tools
-        run: node --test test/
+        run: node --test "test/*.test.mjs"
       - uses: leanprover/lean-action@v1
         with: { build: true, test: false, lint: false }
       - name: Audit and report

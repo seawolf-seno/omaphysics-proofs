@@ -81,7 +81,7 @@ git clone https://github.com/seawolf-seno/omaphysics     # beside it, for the qu
 cd omaphysics-proofs
 lake exe cache get        # prebuilt Mathlib, several GB
 node tools/check.mjs      # build, audit, report
-node --test test/
+node --test "test/*.test.mjs"
 ```
 
 | File | What it is |
