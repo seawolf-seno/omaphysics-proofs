@@ -9,6 +9,7 @@ Part of the Omaphysics block. Fizzy: PacOS board, card #78.
   that didn't happen. The 40 pilot models were drafted by AI that had seen both.
 - Teachers judge what `Export.lean` prints. Anything a model hides from that page is a bug.
 - Always report proved, confirmed and reviewed separately. Never merge them into "verified".
+- Don't post the drafts in `docs/community.md` anywhere unless seno asks.
 - Never record a sign-off nobody gave. `signoffs/` comes only from `tools/accept.mjs`.
 - Student work and class keys stay in `class/` (ignored). No student names anywhere here.
 - Students get no AI; class sets and the review page have none.

@@ -36,6 +36,7 @@ than a model written blind. Teachers' judgment matters all the more.
 |---|---|
 | A physics teacher | [Review models](https://seawolf-seno.github.io/omaphysics-proofs/) in the browser and send your answers |
 | Someone who knows or is learning Lean | Write a model and proof for an open question: [CONTRIBUTING.md](CONTRIBUTING.md) |
+| Good with words | Tell physics teachers about it: [docs/community.md](docs/community.md) |
 | A teacher with a class | Have students find the wrong equation: [docs/class-sets.md](docs/class-sets.md) |
 
 ## How a question is checked

@@ -21,12 +21,12 @@ sign-offs stop counting and it comes back for review.
 
 ## Lean: prove an open question
 
-Pick an open question (`node tools/check.mjs` counts them; any id in Omaphysics'
-`data/unit-N.json` without a model here is open). Say in an issue that you're taking it.
+`node tools/open.mjs 3` lists unit 3's open questions, without their keys. Say in an issue
+which one you're taking.
 
 1. Add a `namespace <name>` with a `Model` and a `checked` theorem to
-   `OmaphysicsProofs/Models/UnitN.lean`. `<name>` is the id with `physics-1.q.` removed and
-   other punctuation turned into `_`.
+   `OmaphysicsProofs/Models/UnitN.lean`. `<name>` is the one
+   `open.mjs` printed.
 2. Write the model **from the question, before looking at the key or the worked solution**.
    That is what makes agreement mean something.
 3. Name fields `given_…` for values in the question, `law_…` for physics, `cond_…` for
