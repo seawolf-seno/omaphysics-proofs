@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omaphysics Proofs: does the model match the question?</title>
+<meta name="description" content="Lean has proved these AP Physics 1 answers follow from a set of equations. Physics teachers check that the equations are the right ones.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 id="title">Does the model match the question?</h1>
+  <p id="lede">Lean, a proof checker, has proved that each answer below follows from the equations shown. It can’t tell whether they are the <em>right</em> equations for the question. That takes a person who knows physics. You don’t need to know Lean, and each question takes a minute or two.</p>
+  <p id="counts" class="muted"></p>
+</header>
+<main>
+  <nav id="tools">
+    <label>Unit <select id="unit"><option value="">All</option></select></label>
+    <label>Show <select id="show"><option value="todo">Needs a teacher</option><option value="all">All</option></select></label>
+    <button type="button" id="open-set">Open a class set</button>
+    <input type="file" id="set-file" accept=".json,application/json" hidden>
+  </nav>
+  <p id="message" role="status"></p>
+  <article id="card" hidden></article>
+</main>
+<footer>
+  <section id="send" hidden></section>
+  <p class="muted">Questions come from <a href="https://github.com/levihgibbons/aceAP">AceAP</a> by levihgibbons, as published in <a href="https://github.com/seawolf-seno/omaphysics">Omaphysics</a>. The models and proofs are at <a href="https://github.com/seawolf-seno/omaphysics-proofs">omaphysics-proofs</a>. AP® is a trademark of College Board, which is not affiliated with and does not endorse this project.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

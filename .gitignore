@@ -1,0 +1,7 @@
+.lake/
+node_modules/
+# Students' work and answer keys stay on the teacher's computer.
+class/
+model-review-*.json
+# Built by tools/check.mjs
+site/data.json
