@@ -19,6 +19,8 @@ Part of the Omaphysics block. Fizzy: PacOS board, card #78.
   (a sign convention). 0 sign-offs. No disagreement with any key. Review page, sign-off tool
   and class sets tested with made-up data in a headless browser; no teacher or student has
   used them.
+- 2027-01-01: first sign-offs, from seno: 3 unit 1 questions agreed (issue #1). Still 0
+  confirmed: each needs a second teacher.
 - Next: sign-offs on the pilot (time them), then unit 1's numeric and expression questions.
 - Not yet: worked-solution steps, ordering and matching questions, unit checking, a shared
   law library.

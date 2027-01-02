@@ -16,7 +16,8 @@ installation, a minute or two each.
 ## Where it stands
 
 A pilot. 40 questions were drawn evenly across all 8 units: 39 are proved in Lean and one can only
-be judged by a teacher. **No teacher has signed off any of them yet.** The other 1,533 are open. The pilot models were
+be judged by a teacher. **None is confirmed yet:** each needs two teachers, and the
+first sign-offs (3 questions, one teacher) came in on January 1, 2027. The other 1,533 are open. The pilot models were
 drafted with AI that had already seen the keys and solutions, so the agreement is weaker evidence
 than a model written blind. Teachers' judgment matters all the more.
 `node tools/check.mjs` prints today's numbers.
